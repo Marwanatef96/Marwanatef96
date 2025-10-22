@@ -47,21 +47,21 @@ Dynamic manga reading platform leveraging Mangadex API
 - 🔖 Bookmarking & reading progress tracking
 - **Tech:** React.js, REST API, Responsive Design
 
-### 💬 [PostFlow](https://github.com/Marwanatef96/postflow) | [Live Demo](https://postflow.vercel.app)
+### 💬 [PostFlow](https://github.com/Marwanatef96/postflow) | [Live Demo](https://post-flow-social-application-kag353ml5.vercel.app/)
 Modern post-sharing social platform
 - ⚡ Server-side rendering with Next.js for optimal performance
 - 🔐 Secure authentication & user profile management
 - 📱 Clean, intuitive UX driving high user retention
 - **Tech:** Next.js, Tarmeez Academy API, SSR
 
-### 🌤️ [Weather App](https://github.com/Marwanatef96/weather-app) | [Live Demo](https://weather-app-demo.vercel.app)
+### 🌤️ [Weather App](https://github.com/Marwanatef96/weather-app) | [Live Demo](https://resilient-tartufo-44b6f5.netlify.app/)
 Real-time weather application with geolocation
 - 🌍 Location-based weather updates
 - 📊 Optimized API calls with caching (40% data reduction)
 - 📱 Fully responsive across all devices
 - **Tech:** JavaScript, REST API, Geolocation API
 
-### 🕌 [Islamic Prayer Times](https://github.com/Marwanatef96/prayer-times) | [Live Demo](https://prayer-times-demo.vercel.app)
+### 🕌 [Islamic Prayer Times](https://github.com/Marwanatef96/prayer-times) | [Live Demo](https://resonant-puffpuff-9be19f.netlify.app/)
 Location-based prayer times application
 - 🌐 Real-time prayer updates for 300+ daily users
 - ⚡ 45% improved performance through smart caching
