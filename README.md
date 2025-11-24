@@ -40,28 +40,28 @@ Computer Engineering graduate passionate about building **high-performance, scal
 
 ## 🔥 Featured Projects
 
-### 🌀 [Sadmanga](https://github.com/Marwanatef96/sadmanga) | [Live Demo](https://sadmanga.vercel.app)
+### 🌀 [Sadmanga](https://github.com/Marwanatef96/SadManga) | [Live Demo](https://sadmanga.vercel.app)
 Dynamic manga reading platform leveraging Mangadex API
 - 📚 Advanced search & filtering across thousands of manga titles
 - 🎨 Responsive, mobile-first UI with optimized image loading
 - 🔖 Bookmarking & reading progress tracking
 - **Tech:** React.js, REST API, Responsive Design
 
-### 💬 [PostFlow](https://github.com/Marwanatef96/postflow) | [Live Demo](https://post-flow-social-application-kag353ml5.vercel.app/)
+### 💬 [PostFlow](https://github.com/Marwanatef96/PostFlow-Social-Application) | [Live Demo](https://post-flow-social-application-kag353ml5.vercel.app/)
 Modern post-sharing social platform
 - ⚡ Server-side rendering with Next.js for optimal performance
 - 🔐 Secure authentication & user profile management
 - 📱 Clean, intuitive UX driving high user retention
 - **Tech:** Next.js, Tarmeez Academy API, SSR
 
-### 🌤️ [Weather App](https://github.com/Marwanatef96/weather-app) | [Live Demo](https://resilient-tartufo-44b6f5.netlify.app/)
+### 🌤️ [Weather App](https://github.com/Marwanatef96/City-Weather-JS) | [Live Demo](https://resilient-tartufo-44b6f5.netlify.app/)
 Real-time weather application with geolocation
 - 🌍 Location-based weather updates
 - 📊 Optimized API calls with caching (40% data reduction)
 - 📱 Fully responsive across all devices
 - **Tech:** JavaScript, REST API, Geolocation API
 
-### 🕌 [Islamic Prayer Times](https://github.com/Marwanatef96/prayer-times) | [Live Demo](https://resonant-puffpuff-9be19f.netlify.app/)
+### 🕌 [Islamic Prayer Times](https://github.com/Marwanatef96/Islamic-Prayer-Times-) | [Live Demo](https://resonant-puffpuff-9be19f.netlify.app/)
 Location-based prayer times application
 - 🌐 Real-time prayer updates for 300+ daily users
 - ⚡ 45% improved performance through smart caching
@@ -92,7 +92,7 @@ Location-based prayer times application
 I'm open to collaborating on interesting projects and discussing opportunities. Feel free to reach out!
 
 📧 **Email:** marwanatef54@gmail.com  
-💼 **LinkedIn:** [linkedin.com/in/marwanatef96](https://linkedin.com/in/marwanatef96)  
+💼 **LinkedIn:** [https://www.linkedin.com/in/marwan-atef-dev/](https://www.linkedin.com/in/marwan-atef-dev/)  
 🌐 **Portfolio:** [marwan-atef-portfolio.vercel.app](https://marwan-atef-portfolio.vercel.app)
 
 ---
