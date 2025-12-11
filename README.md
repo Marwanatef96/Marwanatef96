@@ -72,9 +72,9 @@ Location-based prayer times application
 
 <div align="center">
   
-![Marwan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Marwanatef96&show_icons=true&theme=radical&hide_border=true&count_private=true)
+![Marwan's GitHub Stats](https://github-readme-statss-kappa-one.vercel.app/api?username=Marwanatef96&show_icons=true&theme=radical&hide_border=true&count_private=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Marwanatef96&layout=compact&theme=radical&hide_border=true)
+![Top Languages](https://github-readme-statss-kappa-one.vercel.app/api/top-langs/?username=Marwanatef96&layout=compact&theme=radical&hide_border=true)
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Marwanatef96&theme=radical&hide_border=true)
 
